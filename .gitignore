@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.tmp/
+.env
+.env.*
+!.env.example
+*.log
+.dev.pid
+.DS_Store
+
+review/
