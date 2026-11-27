@@ -1,0 +1,24 @@
+{
+  "name": "air-quality-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Urban air quality that shows its work: one nowcast, the pollutants behind it, and the monitors or model it came from.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test scripts/aqi.test.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0"
+  }
+}
